@@ -1,5 +1,6 @@
 # EXPERIMENT-05-DEVELOPMENT-OF-LADDER-LOGIC-FOR-CAR-PARKING-MANAGEMENT-SYSTEM-USING-PLC-HARDWARE
-
+## NAME : MAHA SHREE M
+## REG.NO: 212224110035
 ### AIM
 
 To develop and implement a Car Parking Management System using Delta
@@ -73,6 +74,14 @@ The ladder logic consists of five networks:
 -   Network 4 -- Parking Full Detection using comparison instruction.
 -   Network 5 -- Parking Available Detection using comparison
     instruction.
+
+### Simulation:
+
+<img width="1920" height="1200" alt="Screenshot (416)" src="https://github.com/user-attachments/assets/60525cca-fe49-4744-9c01-d755e9cf18a2" />
+
+<img width="1920" height="1200" alt="Screenshot (417)" src="https://github.com/user-attachments/assets/eea5bc53-67f2-44df-a9f8-94d6a0a0e489" />
+
+<img width="1920" height="1200" alt="Screenshot (418)" src="https://github.com/user-attachments/assets/7a15ea7e-a629-4528-bdb1-5a0106520e0f" />
 
 ### Result:
 
